@@ -312,6 +312,11 @@
       "yourSpendings": "Your total spendings",
       "yourEarnings": "Your total earnings",
       "yourShare": "Your total share"
+    },
+    "Monthly": {
+      "title": "Monthly Breakdown",
+      "description": "Total spending per month, broken down by category.",
+      "noExpenses": "No expenses yet."
     }
   },
   "Activity": {
@@ -373,6 +378,7 @@
     "Uncategorized": {
       "heading": "Uncategorized",
       "General": "General",
+      "Lending": "Lending",
       "Payment": "Payment"
     },
     "Entertainment": {

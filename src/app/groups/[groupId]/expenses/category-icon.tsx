@@ -16,6 +16,7 @@ import {
   FerrisWheel,
   Fuel,
   Gift,
+  HandCoins,
   HandHelping,
   Home,
   Hotel,
@@ -58,6 +59,8 @@ function getCategoryIcon(category: string): LucideIcon {
       return Banknote
     case 'Uncategorized/Payment':
       return Banknote
+    case 'Uncategorized/Lending':
+      return HandCoins
     case 'Entertainment/Entertainment':
       return FerrisWheel
     case 'Entertainment/Games':

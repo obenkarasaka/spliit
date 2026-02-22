@@ -174,6 +174,10 @@ export function ExpenseForm({
       if (activeUser && activeUser !== 'None' && field?.value === undefined) {
         return activeUser
       }
+      if (field?.value === undefined) {
+        const lastPayer = localStorage.getItem(`${group.id}-lastPayer`)
+        if (lastPayer) return lastPayer
+      }
     }
     return field?.value
   }
@@ -273,6 +277,10 @@ export function ExpenseForm({
 
   const submit = async (values: ExpenseFormValues) => {
     await persistDefaultSplittingOptions(group.id, values)
+
+    if (isCreate && typeof window !== 'undefined' && values.paidBy) {
+      localStorage.setItem(`${group.id}-lastPayer`, values.paidBy)
+    }
 
     // Store monetary amounts in minor units (cents)
     values.amount = amountAsMinorUnits(values.amount, groupCurrency)

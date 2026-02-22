@@ -1,3 +1,4 @@
+import { MonthlySpending } from '@/app/groups/[groupId]/stats/monthly-category-spending'
 import { Totals } from '@/app/groups/[groupId]/stats/totals'
 import {
   Card,
@@ -20,6 +21,15 @@ export function TotalsPageClient() {
         </CardHeader>
         <CardContent className="flex flex-col space-y-4">
           <Totals />
+        </CardContent>
+      </Card>
+      <Card className="mb-4">
+        <CardHeader>
+          <CardTitle>{t('Monthly.title')}</CardTitle>
+          <CardDescription>{t('Monthly.description')}</CardDescription>
+        </CardHeader>
+        <CardContent>
+          <MonthlySpending />
         </CardContent>
       </Card>
     </>
